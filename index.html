@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Izabelli Delcaro · portfólio</title>
+
+  <meta name="description" content="Portfólio de Izabelli Delcaro, desenvolvedora full stack. Projetos com PHP, Laravel, Angular, Java, Spring Boot e ASP.NET Core, APIs REST e testes automatizados.">
+  <link rel="canonical" href="https://izasd.github.io/">
+  <meta property="og:title" content="Izabelli Delcaro · desenvolvedora full stack">
+  <meta property="og:description" content="Projetos com APIs REST, testes automatizados, Angular, Spring Boot e ASP.NET Core.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://izasd.github.io/">
+  <meta property="og:image" content="https://izasd.github.io/assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Izabelli Delcaro, desenvolvedora full stack">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="theme-color" content="#FFF8F1">
+  <link rel="icon" href="assets/flor.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var raiz = document.documentElement;
+      raiz.classList.add("js");
+      try { raiz.dataset.tema = localStorage.getItem("tema") === "noite" ? "noite" : "dia"; } catch (e) { raiz.dataset.tema = "dia"; }
+    })();
+  </script>
+</head>
+<body>
+  <div class="progresso" id="progresso" aria-hidden="true"></div>
+
+  <div class="fundo" aria-hidden="true">
+    <span class="mancha m1"></span>
+    <span class="mancha m2"></span>
+    <span class="mancha m3"></span>
+    <span class="granulado"></span>
+  </div>
+
+  <a class="pular" href="#projetos">pular para os projetos</a>
+
+  <header class="nav">
+    <a class="logo" href="#inicio" aria-label="Voltar ao início">
+      <svg class="logo-flor" viewBox="0 0 64 64" aria-hidden="true">
+        <g class="contorno">
+          <circle cx="32" cy="16" r="12"/><circle cx="47.2" cy="27.1" r="12"/><circle cx="41.4" cy="44.9" r="12"/><circle cx="22.6" cy="44.9" r="12"/><circle cx="16.8" cy="27.1" r="12"/>
+        </g>
+        <g class="petalas">
+          <circle cx="32" cy="16" r="12"/><circle cx="47.2" cy="27.1" r="12"/><circle cx="41.4" cy="44.9" r="12"/><circle cx="22.6" cy="44.9" r="12"/><circle cx="16.8" cy="27.1" r="12"/>
+        </g>
+        <circle class="miolo" cx="32" cy="32" r="9"/>
+      </svg>
+      <span id="logo-nome"></span>
+    </a>
+    <div class="nav-direita">
+      <nav aria-label="Seções">
+        <ul class="nav-links">
+          <li><a href="#projetos">projetos</a></li>
+          <li><a href="#experiencia">experiência</a></li>
+          <li><a href="#sobre">sobre</a></li>
+          <li><a href="#contato">contato</a></li>
+        </ul>
+      </nav>
+      <button class="icon-btn tema-btn" id="tema-btn" type="button" aria-label="Alternar modo noite" title="modo noite">
+        <svg class="icone-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <svg class="icone-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <button class="btn btn-mini btn-primario" type="button" data-abrir-recrutador>⏱ <span>resumo 30s</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="inicio">
+      <div class="hero-texto" id="hero-texto"></div>
+      <div class="hero-arte" id="hero-arte"></div>
+    </section>
+
+    <div class="fitas" id="fitas" aria-hidden="true"></div>
+
+    <section class="secao wrap" id="projetos" style="--hl: var(--rosa-2)">
+      <header class="secao-topo">
+        <div>
+          <p class="kicker">01 · projetos</p>
+          <h2>coisas que eu <em>construí</em></h2>
+        </div>
+        <div class="filtros" id="filtros" role="group" aria-label="Filtrar projetos por categoria"></div>
+      </header>
+      <div class="grade" id="grade"></div>
+    </section>
+
+    <section class="secao wrap" id="experiencia" style="--hl: var(--lilas-2)">
+      <header class="secao-topo">
+        <div>
+          <p class="kicker">02 · experiência</p>
+          <h2>onde eu <em>trabalho</em></h2>
+        </div>
+      </header>
+      <ol class="experiencias" id="experiencias"></ol>
+    </section>
+
+    <section class="secao wrap" id="terminal-secao" style="--hl: var(--ceu-2)">
+      <header class="secao-topo">
+        <div>
+          <p class="kicker">✦ extra</p>
+          <h2>prefere o <em>terminal?</em></h2>
+        </div>
+        <p class="secao-nota">Um mini terminal de verdade. Digite <kbd>help</kbd> ou clique numa sugestão. Atalho: <kbd>/</kbd></p>
+      </header>
+      <div class="terminal reveal" id="terminal">
+        <div class="term-barra">
+          <span class="janela" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="term-titulo" id="term-titulo"></span>
+        </div>
+        <div class="term-corpo" id="term-corpo">
+          <div class="term-saida" id="term-saida" role="log" aria-live="polite"></div>
+          <form class="term-entrada" id="term-form" autocomplete="off">
+            <label class="term-prompt" for="term-input" id="term-prompt"></label>
+            <input class="term-input" id="term-input" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" enterkeyhint="send">
+          </form>
+        </div>
+      </div>
+      <div class="term-sugestoes" id="term-sugestoes"></div>
+    </section>
+
+    <section class="secao wrap" id="sobre" style="--hl: var(--menta-2)">
+      <header class="secao-topo">
+        <div>
+          <p class="kicker">03 · sobre</p>
+          <h2>um pouco <em>sobre mim</em></h2>
+        </div>
+      </header>
+      <div class="sobre">
+        <div class="sobre-card reveal" id="sobre-texto"></div>
+        <div class="habilidades" id="habilidades"></div>
+      </div>
+      <h3 class="subtitulo" id="trajetoria-titulo">formação</h3>
+      <ol class="linha-do-tempo" id="trajetoria"></ol>
+    </section>
+
+    <section class="secao wrap" id="contato" style="--hl: var(--manteiga-2)">
+      <div class="contato reveal" id="contato-card"></div>
+    </section>
+  </main>
+
+  <footer class="rodape wrap" id="rodape"></footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="modal-titulo">
+    <button class="modal-fechar icon-btn" type="button" aria-label="Fechar" data-fechar>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal-rolagem" id="modal-conteudo"></div>
+  </dialog>
+
+  <dialog class="modal recrutador" id="recrutador" data-cor="lilas" aria-labelledby="rec-titulo">
+    <button class="modal-fechar icon-btn" type="button" aria-label="Fechar" data-fechar>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="modal-rolagem" id="rec-conteudo"></div>
+  </dialog>
+
+  <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
