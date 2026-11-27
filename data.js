@@ -88,7 +88,7 @@ window.PORTFOLIO = {
       imagem: "assets/projetos/encurtador-estatisticas.webp",
       destaque: true,
       status: "em produção",
-      papel: "projeto solo · 57 commits",
+      papel: "projeto solo · 65 commits",
       impacto: "96 testes automatizados rodando no CI a cada push",
       resumo: "Encurtador com contas, QR Code, links com expiração e estatísticas de cliques por dia, país, navegador e dispositivo.",
       problema: "Links longos são difíceis de compartilhar e não dizem nada sobre quem clicou neles. Um encurtador público também precisa se proteger de abuso e de tentativas de adivinhar senhas.",
