@@ -12,6 +12,7 @@ Portfólio de **Izabelli Delcaro**, desenvolvedora full stack.
 |---|---|---|
 | [Encurtador de Links](https://github.com/izasd/encurtador-url) · [no ar](https://encurtador-4qz0.onrender.com) | Encurtador com contas, QR Code, links com expiração e estatísticas de cliques. 96 testes automatizados rodando no CI | ASP.NET Core, Angular, PostgreSQL, Docker |
 | [Catálogo Digital do Mármore](https://ig.lairocks.com) | API do catálogo da Indicação Geográfica do Mármore de Cachoeiro de Itapemirim (projeto de extensão) | Java, Spring Boot |
+| [LyricPulse AI (TCC)](https://github.com/izasd/brazilian-lyrics-genre-classification) | Classificação de 9 gêneros musicais brasileiros só pela letra, testada em artistas inéditos. F1 macro de 0,286, mais que o dobro do acaso | Python, scikit-learn, PyTorch, BERTimbau, FastAPI |
 | [Busca Híbrida](https://github.com/izasd/busca-hibrida-bandas-rock) | Comparação entre BM25, embeddings e a fusão dos dois. nDCG@10 de 0,996 na melhor fusão | Python, Sentence Transformers |
 
 ## Sobre o site
