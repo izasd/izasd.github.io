@@ -33,22 +33,6 @@ window.PORTFOLIO = {
 
   experiencias: [
     {
-      cargo: "Estagiária em Desenvolvimento Full Stack",
-      empresa: "Co Creators Collab",
-      periodo: "08/2026 — atual",
-      local: "remoto",
-      atual: true,
-      cor: "lilas",
-      itens: [
-        "Desenvolvo e mantenho aplicações web full stack com PHP, Laravel, Angular e TypeScript: novas funcionalidades, correção de bugs e melhorias de interface e usabilidade.",
-        "Implemento e integro APIs REST, regras de negócio, validações e migrations de banco para módulos financeiros, cadastros e relatórios.",
-        "Desenvolvo autenticação, controle de sessões e verificação de e-mail, com tratamento de expiração e reenvio de links de acesso.",
-        "Escrevo testes automatizados com PHPUnit e testo os endpoints com Postman e Insomnia.",
-        "Uso Git e GitLab (branches, merge requests, conflitos e pipelines de CI/CD) em um time que segue Scrum.",
-      ],
-      stack: ["PHP", "Laravel", "Angular", "TypeScript", "PHPUnit", "GitLab CI/CD", "Scrum"],
-    },
-    {
       cargo: "Desenvolvimento Back-end",
       empresa: "Projeto de Extensão IG — Catálogo Digital de Rochas Ornamentais",
       periodo: "01/2026 — atual",
@@ -63,6 +47,21 @@ window.PORTFOLIO = {
         "Participo da plataforma de visualização e comparação de materiais, com QR Codes que levam às páginas do catálogo.",
       ],
       stack: ["Java", "Spring Boot", "API REST", "Postman", "Insomnia"],
+    },
+    {
+      cargo: "Estagiária em Desenvolvimento Full Stack",
+      empresa: "Co Creators Collab",
+      periodo: "08/2026 — 12/2026",
+      local: "remoto",
+      cor: "lilas",
+      itens: [
+        "Desenvolvi e mantive aplicações web full stack com PHP, Laravel, Angular e TypeScript: novas funcionalidades, correção de bugs e melhorias de interface e usabilidade.",
+        "Implementei e integrei APIs REST, regras de negócio, validações e migrations de banco para módulos financeiros, cadastros e relatórios.",
+        "Desenvolvi autenticação, controle de sessões e verificação de e-mail, com tratamento de expiração e reenvio de links de acesso.",
+        "Escrevi testes automatizados com PHPUnit e testei os endpoints com Postman e Insomnia.",
+        "Usei Git e GitLab (branches, merge requests, conflitos e pipelines de CI/CD) num time que seguia Scrum.",
+      ],
+      stack: ["PHP", "Laravel", "Angular", "TypeScript", "PHPUnit", "GitLab CI/CD", "Scrum"],
     },
     {
       cargo: "Estagiária em Suporte Técnico",
@@ -167,6 +166,37 @@ window.PORTFOLIO = {
       links: { github: "https://github.com/izasd/brazilian-lyrics-genre-classification", demo: "" },
       nota: "As letras e os modelos treinados não são distribuídos, então não há versão online. O código da plataforma web (API e painel) está em github.com/izasd/LyricPulse-AI.",
       imagens: ["assets/projetos/lyricpulse-metricas.webp", "assets/projetos/lyricpulse-similaridade.webp"],
+    },
+    {
+      id: "rachaconta",
+      titulo: "RachaConta: despesas divididas em grupo",
+      categoria: "full stack",
+      ano: "2026",
+      cor: "ceu",
+      emoji: "💸",
+      imagem: "assets/projetos/rachaconta-saldos.webp",
+      destaque: true,
+      status: "em produção",
+      papel: "projeto solo · 64 commits",
+      impacto: "383 testes automatizados, alguns com milhares de casos sorteados",
+      resumo: "Divisor de despesas em grupo: cada pessoa lança o que pagou, e o app calcula os saldos e sugere quem paga quem para todo mundo ficar quite.",
+      problema: "Numa viagem ou numa casa dividida, cada um paga uma coisa e no fim ninguém sabe quem deve para quem. E dinheiro não aceita erro de arredondamento: R$ 100,00 dividido por 3 não pode virar R$ 99,99.",
+      solucao: "Uma aplicação completa: API em ASP.NET Core com PostgreSQL e site em Angular. A turma entra no grupo por um link de convite, lança despesas divididas igualmente, por valor ou por porcentagem, e segue as sugestões de pagamento até zerar os saldos.",
+      destaques: [
+        "Dinheiro guardado e calculado em centavos inteiros, sem ponto flutuante: as partes de uma despesa sempre somam exatamente o total",
+        "Divisão igual, por valor ou por porcentagem; o centavo que sobra vai para quem perdeu mais no arredondamento (método do maior resto)",
+        "Sugestão de pagamentos com um algoritmo guloso, que zera um grupo de n pessoas com no máximo n − 1 pagamentos",
+        "Regras de dinheiro num projeto de domínio separado da API e do banco, testadas com milhares de casos sorteados",
+        "Edição simultânea da mesma despesa protegida por trava de linha no PostgreSQL (SELECT ... FOR UPDATE)",
+        "Login com JWT e senhas com hash PBKDF2, limites de requisições e conta de visitante apagada em 24 horas",
+        "383 testes com xUnit, Testcontainers e Vitest, CI no GitHub Actions e deploy em contêiner no Render",
+      ],
+      arquitetura: ["Angular", "API ASP.NET Core", "domínio: divisão e saldos", "PostgreSQL"],
+      aprendizado: "Testes com casos sorteados acham o que exemplos escritos à mão deixam passar. A primeira versão da divisão por porcentagem dava o centavo que sobrava aos primeiros da lista, e um teste com mil divisões sorteadas achou alguém cuja parte era exata ganhando um centavo a mais. A regra virou o método do maior resto.",
+      stack: ["C#", "ASP.NET Core", "Angular", "TypeScript", "PostgreSQL", "EF Core", "xUnit", "Testcontainers", "Vitest", "Docker", "GitHub Actions"],
+      links: { github: "https://github.com/izasd/racha-conta", demo: "https://racha-conta-e6ma.onrender.com" },
+      nota: "O servidor gratuito hiberna: o primeiro acesso pode levar cerca de 1 minuto. Clique em “Entrar como visitante” para ver um grupo de exemplo, uma viagem para Floripa com quatro pessoas.",
+      imagens: ["assets/projetos/rachaconta-extrato.webp", "assets/projetos/rachaconta-despesa.webp"],
     },
     {
       titulo: "Biblioteca: do monólito ao modular",
@@ -357,7 +387,7 @@ window.PORTFOLIO = {
 
   sobre: [
     "Comecei na informática pelo curso técnico integrado ao ensino médio no Ifes, em 2019, e segui para o bacharelado em Sistemas de Informação, com conclusão prevista para dezembro de 2026.",
-    "No suporte técnico da Arco Websites, resolvi problemas de hospedagem, DNS e integrações quando os sistemas quebravam de verdade. Hoje sou estagiária full stack na Co Creators Collab, com PHP, Laravel e Angular num time que segue Scrum, e no projeto de extensão da IG do Mármore desenvolvo a API em Java e Spring Boot de um catálogo de rochas ornamentais.",
+    "No suporte técnico da Arco Websites, resolvi problemas de hospedagem, DNS e integrações quando os sistemas quebravam de verdade. Na Co Creators Collab, fui estagiária full stack com PHP, Laravel e Angular num time que seguia Scrum. Hoje, no projeto de extensão da IG do Mármore, desenvolvo a API em Java e Spring Boot de um catálogo de rochas ornamentais.",
     "Tenho interesse especial em qualidade: regras de negócio bem definidas, APIs consistentes e testes automatizados.",
   ],
 
